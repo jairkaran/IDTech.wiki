@@ -21,17 +21,10 @@ Het project combineert zowel technische als visuele ontwerpprincipes, met de nad
 
 ### 🔧 Techniek & Implementatie
 - [Dataverwerking](./Dataverwerking.md) – hoe ruwe API-data wordt opgeschoond en gestandaardiseerd  
-- [API-documentatie](./API-documentatie.md) – uitleg van de gebruikte endpoints en normalizers
-- [Componentenoverzicht](./Componentenoverzicht.md) – documentatie van alle Svelte componenten  
-- [Store-structuur](./Store-structuur.md) – uitleg van Svelte stores, reactivity, en dataflow 
-- [Coding standards](./Coding-standards.md) - afspraken over structuur, naming en projectindeling  
-
-### 🔍 Onderzoek & Proces
-- [Filter- en vergelijkingsontwerp](./Filter-en-vergelijkingsontwerp.md) - hoe het project is geëvolueerd tijdens ontwikkeling  
-- [Ontwerp van de kaarten](./Ontwerp-van-de-kaarten.md) – waar en hoe AI (ChatGPT) is ingezet in dit project  
-- [Gebruik van AI](./Gebruik-van-AI.md) – visuele keuzes voor leesbaarheid en consistentie  
-- [Iteraties & verbeteringen](./Iteraties-en-verbeteringen.md) – keuzes achter interactie en feedback
-
+- **Componentenoverzicht** – documentatie van alle Svelte componenten - **Store-structuur** – uitleg van Svelte stores, reactivity, en dataflow 
+- **Coding standards** – afspraken over structuur, naming en projectindeling ### 🔍 Onderzoek & Proces 
+- **Filter- en vergelijkingsontwerp** – keuzes achter interactie en feedback 
+- **Ontwerp van de kaarten** – visuele keuzes voor leesbaarheid en consistentie 
 ---
 
 ## 🛠 Gebruikte technologieën
