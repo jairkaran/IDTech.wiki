@@ -192,15 +192,6 @@ De UI stuurt alleen de naam door en heeft geen kennis van de data-ophaalstrategi
 
 ---
 
-### Waarom deze store-structuur?
-
-Deze opzet is bewust gekozen om:
-- componenten zo simpel mogelijk te houden  
-- data-logica te centraliseren  
-- hergebruik en uitbreiding makkelijker te maken  
-
----
-
 ## 🧩 4. UI componenten
 
 De UI bestaat uit herbruikbare Svelte componenten die zich uitsluitend richten op:
