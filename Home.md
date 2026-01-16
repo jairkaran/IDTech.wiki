@@ -21,7 +21,7 @@ Het project combineert zowel technische als visuele ontwerpprincipes, met de nad
 
 ### 🔧 Techniek & Implementatie
 - [Dataverwerking](./Dataverwerking.md) – hoe ruwe API-data wordt opgeschoond en gestandaardiseerd  
-- **Componentenoverzicht** – documentatie van alle Svelte componenten - **Store-structuur** – uitleg van Svelte stores, reactivity, en dataflow 
+- [Architecture en Dataflow](Architecture-and-Data-Flow.md) – documentatie van Svelte componenten - **Store-structuur** – uitleg van Svelte stores en dataflow 
 - **Coding standards** – afspraken over structuur, naming en projectindeling ### 🔍 Onderzoek & Proces 
 - **Filter- en vergelijkingsontwerp** – keuzes achter interactie en feedback 
 - **Ontwerp van de kaarten** – visuele keuzes voor leesbaarheid en consistentie 
