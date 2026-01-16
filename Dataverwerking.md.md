@@ -103,17 +103,4 @@ Normalisatie zorgt ervoor dat:
 }
 ```
 
----
 
-## ✔ Resultaat
-
-De data is:
-
-- betrouwbaar  
-- uniform  
-- klaar om te gebruiken in visualisaties  
-- makkelijk uitbreidbaar als later extra API’s worden toegevoegd  
-
-Dit vormt de basis voor alle visualisaties in Dino Compare.
-
----
