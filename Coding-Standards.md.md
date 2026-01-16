@@ -25,7 +25,6 @@ src/
 │  ├─ utils/           # Helpers en normalizers
 │  └─ styles/          # Globale styles (optioneel)
 ├─ routes/             # Pagina’s en layouts
-└─ app.html
 ```
 
 Elke map heeft één duidelijke verantwoordelijkheid.  
